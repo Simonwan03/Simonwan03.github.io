@@ -56,7 +56,7 @@ _NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
 
 ## 获奖情况
 
-- **巴黎综合理工学院基金会卓越奖学金（Bourse d'excellence）**，2024
+- **巴黎综合理工学院基金会卓越奖学金（Bourse d'excellence）**，2025
 - **中国大学生程序设计竞赛（CCPC）上海赛区**，2022 <span style="float: right">银奖</span>
 - **全国高中数学联赛（江苏赛区）**，2021 <span style="float: right">二等奖</span>
 - **全国中学生物理竞赛（江苏赛区）**，2021 <span style="float: right">二等奖</span>
