@@ -55,7 +55,7 @@ _NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
 
 ## Awards
 
-- **Excellence Scholarship, Fondation de l'École Polytechnique** <span style="float: right">Sponsored by Squarepoint</span>
+- **Excellence Scholarship, Fondation de l'École Polytechnique**, 2024
 - **China Collegiate Programming Contest (CCPC), Shanghai Region**, 2022 <span style="float: right">Silver Prize</span>
 - **National Olympiad in Mathematics in Provinces, Jiangsu**, 2021 <span style="float: right">Second Prize</span>
 - **National Olympiad in Physics in Provinces, Jiangsu**, 2021 <span style="float: right">Second Prize</span>
