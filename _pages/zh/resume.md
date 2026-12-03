@@ -28,12 +28,6 @@ nav_order: 5
 **上海交通大学** · 中国 上海 <span style="float: right">2022 – 2026</span><br>
 信息工程 工学学士 & 法语 文学学士
 
-## 科研成果
-
-**[Benchmarking Machine Learning for Chaotic Three-Body Dynamics in Astrophysics](https://arxiv.org/abs/2611.08634)** <span style="float: right">2026</span><br>
-**Sheng Wan**, Pavan Vynatheya, Duo Xu, Li Kevin Wenliang, Ye Zhu<br>
-_NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
-
 ## 实习经历
 
 **上海洛书投资** · 中国 上海 <span style="float: right">2026 年 6 月 – 2026 年 8 月</span><br>
@@ -53,6 +47,12 @@ _NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
 
 - **物联网数据平台开发**：基于 Java Spring 搭建实时 MQTT 物联网数据管道，利用反射实现可配置的数据处理，并通过 Redis 分布式锁保证并发安全。
 - **数据库优化**：解决 SQL 分页问题并优化数据库查询，提升了数据读取的可靠性与查询性能。
+
+## 科研成果
+
+**[Benchmarking Machine Learning for Chaotic Three-Body Dynamics in Astrophysics](https://arxiv.org/abs/2611.08634)** <span style="float: right">2026</span><br>
+**Sheng Wan**, Pavan Vynatheya, Duo Xu, Li Kevin Wenliang, Ye Zhu<br>
+_NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
 
 ## 获奖情况
 

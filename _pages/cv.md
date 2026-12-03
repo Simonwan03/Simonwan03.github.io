@@ -27,12 +27,6 @@ Diplôme d'Ingénieur (Master's Level), Major in Artificial Intelligence
 **Shanghai Jiao Tong University** · Shanghai, China <span style="float: right">2022 – 2026</span><br>
 B.Eng. in Information Engineering & B.A. in French Literature
 
-## Research
-
-**[Benchmarking Machine Learning for Chaotic Three-Body Dynamics in Astrophysics](https://arxiv.org/abs/2611.08634)** <span style="float: right">2026</span><br>
-**Sheng Wan**, Pavan Vynatheya, Duo Xu, Li Kevin Wenliang, Ye Zhu<br>
-_NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
-
 ## Experience
 
 **Shanghai Luoshu Investment** · Shanghai, China <span style="float: right">June 2026 – August 2026</span><br>
@@ -52,6 +46,12 @@ Software Developer Intern
 
 - **IoT Data Platform Development**: Built a real-time MQTT-based IoT data pipeline using Java Spring, enabling configurable data processing through reflection and ensuring concurrency-safe operations with Redis distributed locks.
 - **Database Optimization**: Resolved SQL pagination issues and optimized database queries, improving data retrieval reliability and query performance.
+
+## Research
+
+**[Benchmarking Machine Learning for Chaotic Three-Body Dynamics in Astrophysics](https://arxiv.org/abs/2611.08634)** <span style="float: right">2026</span><br>
+**Sheng Wan**, Pavan Vynatheya, Duo Xu, Li Kevin Wenliang, Ye Zhu<br>
+_NeurIPS 2026 Workshop: Sim2Science: ML with Imperfect Scientific Models_
 
 ## Awards
 
